@@ -24,7 +24,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---                               |
     | n    | Dauer insgesamt in Stunden |
 
-  * **dust_collection_count** - Times Dust Collectede
+  * **dust_collection_count** - Times Dust Collected
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | ? |
