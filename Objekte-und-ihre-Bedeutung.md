@@ -298,7 +298,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 1    | ? |
 
   * **mop_mode** - Mop mode
-    > Positionsbestimmung
+    > Wischroute
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
@@ -381,4 +381,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-     
+       
