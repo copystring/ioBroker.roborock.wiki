@@ -1,5 +1,3 @@
-# Objekte und ihre Bedeutung im Adapter iobroker.roborock
-
 Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
 Ergänzungen und Korrekturen der Liste sind willkommen!
@@ -70,8 +68,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **finish_reason** - Clean Finish Reason
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 54    | ? Zonenreinigung beendet |
-    | 56    | ? Einzelzimmerreinigung beendet |
+    | 54    | ? |
+    | 56    | ? |
 
   * **map_flag** - ID of used map
     | Wert | Bedeutung                         |
@@ -81,8 +79,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **start_type** - Start Type
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 2    | ? Einzelzimmer - iobroker |
-    | 101    | ? Zone - Handy-App |
+    | 2    | ? |
+    | 101    | ? |
 
   * **wash_count** - Number of washes
     | Wert | Bedeutung                         |
@@ -382,4 +380,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-  
+    
