@@ -1,135 +1,137 @@
 Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
-* # cleaninginfo.*
+Ergänzungen und Korrekturen der Liste sind willkommen!
 
-  * *clean_area* - Total Area
+* ## cleaninginfo.*
+
+  * **clean_area** - Total Area
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Summe der gereinigten Fläche in m²|
 
-  * *clean_count* - Cycles
+  * **clean_count** - Cycles
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Gesamtzahl der Reinigungszyklen |
 
-  * *clean_time* - Total Time
+  * **clean_time** - Total Time
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Dauer insgesamt in Stunden |
 
-  * *dust_collection_count* - Times Dust Collected
+  * **dust_collection_count** - Times Dust Collected
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | ? |
 
-* # cleaninginfo.Records.n
+* ## cleaninginfo.Records.n
 
-  * *cleaninginfo.Records.n*
+  * **cleaninginfo.Records.n**
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | Nummer des Reinigungsvorganges |
 
-  * *area* - Cleaning Area
+  * **area** - Cleaning Area
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | gereinigte Fläche in m² |
 
-  * *begin* - Start cleaning time
+  * **begin** - Start cleaning time
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | ...    | Start (Tag, Uhrzeit) |
 
-  * *clean_type* - Clean Type
+  * **clean_type** - Clean Type
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 2    | ? |
     | 3    | ? |
 
-  * *complete* - Completion Type
+  * **complete** - Completion Type
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 1    | ? |
 
-  * *duration* - Duration cleaning time
+  * **duration** - Duration cleaning time
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | Reinigungsdauer in Minuten |
 
-  * *end* - End cleaning time
+  * **end** - End cleaning time
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | ...    | Ende (Tag, Uhrzeit) |
 
-  * *finish_reason* - Clean Finish Reason
+  * **finish_reason** - Clean Finish Reason
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 54    | ? |
-    | 56    | ? |
+    | 54    | ? Zonenreinigung beendet |
+    | 56    | ? Einzelzimmerreinigung beendet |
 
-  * *map_flag* - ID of used map
+  * **map_flag** - ID of used map
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | Nummer der genutzten Karte, z.B. Etage |
 
-  * *start_type* - Start Type
+  * **start_type** - Start Type
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 2    | ? |
-    | 101    | ? |
+    | 2    | ? Einzelzimmer - iobroker |
+    | 101    | ? Zone - Handy-App |
 
-  * *wash_count* - Number of washes
+  * **wash_count** - Number of washes
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | Anzahl (der Reinigungen in der Waschstation?) |
 
-* # commands.*
+* ## commands.*
 
-  * *app_charge* - Charge vacuum
+  * **app_charge** - Charge vacuum
     >Laden beginnen
 
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Andocken an Ladestation, Laden beginnt |
 
-  * *app_pause* - Pause vacuum
+  * **app_pause** - Pause vacuum
     > Unterbrechnung /  Pause
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Pause beginnt |
 
-  * *app_segment_clean* - Start room cleaning
+  * **app_segment_clean** - Start room cleaning
     > Einzelzimmerreinigung
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Start Einzelzimmerreinigung |
 
-  * *find_me* - Find me
+  * **find_me** - Find me
     > Suche nach dem Roboter
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | suchen, Roboter meldet sich vom aktuellen Standort |
 
-  * *resume_segment_clean* - Resume room cleaning
+  * **resume_segment_clean** - Resume room cleaning
     > Einzelzimmerreinigung fortsetzen
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Fortsetzen der Einzelzimmerreinigung |
 
-  * *resume_zoned_clean* - Resume zone cleaning
+  * **resume_zoned_clean** - Resume zone cleaning
     > Zonenreinigung fortsetzen
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Fortsetzen der Zonenreinigung |
 
-  * *set_carpet_clean_mode* - Carpet Avoidance Mode
+  * **set_carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
   
     | Wert | Bedeutung                         |
@@ -138,7 +140,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 1    | anheben Wischmopp / rise |
     | 2    | ignorieren Teppich / ignore |
 
-  * *set_custom_mode* - Sunction power
+  * **set_custom_mode** - Sunction power
     > Saugstärke
   
     | Wert | Bedeutung                         |
@@ -150,7 +152,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 105    | aus / off |
     | 108    | max+ |
 
-  * *set_mop_mode* - Mop Route
+  * **set_mop_mode** - Mop Route
     > Wischroute
   
     | Wert | Bedeutung                         |
@@ -159,7 +161,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 301    | gründlich |
     | 303    | gründlich+ |
 
-  * *set_water_box_custom_mode* - Scrub intensity
+  * **set_water_box_custom_mode** - Scrub intensity
     > Wischintensität
   
     | Wert | Bedeutung                         |
@@ -171,28 +173,28 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
 
 * ## consumables.*
 
-  * *125* - Main brush life
+  * **125** - Main brush life
     > Hauptbürste
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0 … 100 % | Zustand der Hauptbürste (Nutzungsdauer, ok = 100%) |
 
-  * *126* - Side brush life
+  * **126** - Side brush life
     > seitliche Bürste
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0 … 100 % | Zustand der seitlichen Bürste  (Nutzungsdauer, ok = 100%) |
 
-  * *127* - Filter life
+  * **127** - Filter life
     > Filter
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0 … 100 % | Zustand des Staubfilters (Nutzungsdauer, ok = 100%) |
 
-  * *sensor_dirty_time* - Sensors time since last cleaning
+  * **sensor_dirty_time** - Sensors time since last cleaning
     > Zustand der Sensoren
   
     | Wert | Bedeutung                         |
@@ -201,7 +203,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
 
 * ## deviceStatus.*
 
-  * *back_type* - Back Type
+  * **back_type** - Back Type
     > Rückkehrart
   
     | Wert | Bedeutung                         |
@@ -209,14 +211,14 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | -1 | nein (ist nicht beim Rückkehren) |
     | 0 | fährt zurück |
 
-  * *battery* - Battery Percentage
+  * **battery** - Battery Percentage
     > Ladezustand des Akkus
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0 … 100 % | Akkuladezustand |
 
-  * *carpet_clean_mode* - Carpet Avoidance Mode
+  * **carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
   
     | Wert | Bedeutung                         |
@@ -225,7 +227,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 1    | anheben Wischmopp / rise |
     | 2    | ignorieren Teppich / ignore |
 
-  * *fan_power* - Fan power
+  * **fan_power** - Fan power
     > Saugstärke
   
     | Wert | Bedeutung                         |
@@ -237,7 +239,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 105    | aus / off |
     | 108    | max+ |
 
-  * *home_sec_status* - Home Security Status
+  * **home_sec_status** - Home Security Status
     > Sicherheitsstatus (?)
   
     | Wert | Bedeutung                         |
@@ -245,7 +247,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 101    | bei Kamera eingeschaltet |
     | 102    | bei Kamera ausgeschaltet |
 
-  * *in_cleaning* - is Cleaning
+  * **in_cleaning** - is Cleaning
     > Reinigungsart
   
     | Wert | Bedeutung                         |
@@ -254,7 +256,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 2    | Zone |
     | 3    | Raum |
 
-  * *in_fresh_state* - in Fresh State
+  * **in_fresh_state** - in Fresh State
     > ?
   
     | Wert | Bedeutung                         |
@@ -262,15 +264,15 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 0    | ? |
     | 1    | ? |
 
-  * *in_returning* - is returning
+  * **in_returning** - is returning
     > auf Rückkehr
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 0    | ? |
-    | 1    | ? |
+    | 0    | nein |
+    | 1    | ja |
 
-  * *is_exploring* - is Exploring
+  * **is_exploring** - is Exploring
     > Räume erkunden, Karte erstellen
   
     | Wert | Bedeutung                         |
@@ -278,7 +280,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 0    | nein |
     | 1    | ja |
 
-  * *is_locating* - is Locating
+  * **is_locating** - is Locating
     > Positionsbestimmung
   
     | Wert | Bedeutung                         |
@@ -286,14 +288,15 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 0    | nein |
     | 1    | ja |
 
-  * *lab_status* - Lab Status
+  * **lab_status** - Lab Status
     > ?
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0    | ? |
+    | 1    | ? |
 
-  * *mop_mode* - Mop mode
+  * **mop_mode** - Mop mode
     > Positionsbestimmung
   
     | Wert | Bedeutung                         |
@@ -302,7 +305,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 301    | gründlich |
     | 303    | gründlich+ |
 
-  * *state* - State
+  * **state** - State
     > Status
   
     | Wert | Bedeutung                         |
@@ -316,9 +319,9 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 11   | Punktreinigung |
     | 16   | Fahrt zum Ziel |
     | 17   | Zonenreinigung |
-    | 17   | Raumreinigung |
+    | 18   | Raumreinigung |
 
-  * *water_box_carriage_status* - Water Box Carriage Status
+  * **water_box_carriage_status** - Water Box Carriage Status
     > Wischmopp
   
     | Wert | Bedeutung                         |
@@ -326,7 +329,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 0    | entfernt |
     | 1    | installiert |
 
-  * *water_box_custom_mode* - Scrub Intensity
+  * **water_box_custom_mode** - Scrub Intensity
     > Wischintensität
   
     | Wert | Bedeutung                         |
@@ -336,14 +339,14 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 202    | mittel |
     | 203    | intensiv |
 
-  * *water_box_mod* - Amount of water to use
+  * **water_box_mod** - Amount of water to use
     > ?
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 202    | mittel |
 
-  * *water_box_status* - Water Box Status
+  * **water_box_status** - Water Box Status
     > Wassertank
   
     | Wert | Bedeutung                         |
@@ -351,7 +354,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 0    | entfernt |
     | 1    | installiert |
 
-  * *water_shortage_status* - Water Shortage Status
+  * **water_shortage_status** - Water Shortage Status
     > Wasserstand Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
   
     | Wert | Bedeutung                         |
@@ -361,7 +364,7 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
 
 * ## floors.*
 
-  * *cleanCount* - Clean count
+  * **cleanCount** - Clean count
     > Reinigungszyklen, Anzahl
   
     | Wert | Bedeutung                         |
@@ -370,11 +373,11 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
     | 2 | zwei Durchgänge |
     | 3 | drei Durchgänge |
 
-  * *n.xx* - Etagen- und Raumname
+  * **n.xx** - Etagen- und Raumname
     > Etagen- und Raumname aus der Handy-App
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-  
+    
