@@ -1,3 +1,5 @@
+# Objekte und ihre Bedeutung im Adapter iobroker.roborock
+
 Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
 Ergänzungen und Korrekturen der Liste sind willkommen!
@@ -380,4 +382,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-    
+  
