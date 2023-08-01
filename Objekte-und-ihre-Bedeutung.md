@@ -399,5 +399,5 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 0 | ? |
-  
+    | 0 | keine Station |
+    | 3 | Reinigungsstation |
