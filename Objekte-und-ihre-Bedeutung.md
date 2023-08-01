@@ -392,6 +392,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---: | :---: |
     | 0 | Wassertank voll |
     | 38 | Wassertank leer |
+    | 40 | Filter unten rechts fehlt |
 
   * **dock_type** - Dock Type
     > Dock Typ
