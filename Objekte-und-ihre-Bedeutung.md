@@ -2,6 +2,8 @@ Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geb
 
 Ergänzungen und Korrekturen der Liste sind willkommen!
 
+# Roboter
+
 * ## cleaninginfo.*
 
   * **clean_area** - Total Area
@@ -378,4 +380,23 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---: | :---: |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
+  
+# Dock
+
+* ## deviceStatus.*
+
+  * **dock_error_status** - Dock Error Status
+    > Fehlernummer Dock
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 0 | Wassertank voll |
+    | 38 | Wassertank leer |
+
+  * **dock_type** - Dock Type
+    > Dock Typ
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 0 | ? |
            
