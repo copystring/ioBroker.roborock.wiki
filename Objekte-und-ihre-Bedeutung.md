@@ -383,6 +383,22 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
 # Dock
 
+* ## consumables.*
+
+* **cleaning_brush_work_times** - High-speed maintenance brush
+    > Zeit seit letzer Wartung der Mop-Reinigungsbürste
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Zeit seit der letzten Wartung in Stunden |
+  
+* **strainer_work_times** - Water Filter
+    > Zeit seit letzer Wartung des Wasserfilters
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Zeit seit der letzten Wartung in Stunden |
+  
 * ## deviceStatus.*
 
   * **dock_error_status** - Dock Error Status
@@ -390,8 +406,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 0 | Wassertank voll |
+    | 0 | kein Fehler |
     | 38 | Wassertank leer |
+    | 39 | Schmutzwasserbehälter voll |
     | 40 | Wasserfilter fehlt |
 
   * **dock_type** - Dock Type
