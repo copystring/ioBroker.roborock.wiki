@@ -385,19 +385,19 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
 * ## consumables.*
 
-* **cleaning_brush_work_times** - High-speed maintenance brush
-    > Zeit seit letzer Wartung der Mop-Reinigungsbürste
+  * **cleaning_brush_work_times** - High-speed maintenance brush
+    > Dock Wasserfilter Anzahl Benutzung
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | n | Zeit seit der letzten Wartung in Stunden |
+    | n | Anzahl Benutzung |
   
-* **strainer_work_times** - Water Filter
-    > Zeit seit letzer Wartung des Wasserfilters
+  * **strainer_work_times** - Water Filter
+    > Dock Reinigungsbürste Anzahl Benutzung
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | n | Zeit seit der letzten Wartung in Stunden |
+    | n | Anzahl Benutzung |
   
 * ## deviceStatus.*
 
