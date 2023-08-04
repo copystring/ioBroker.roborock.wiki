@@ -401,6 +401,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
 * ## deviceStatus.*
 
+  * **back_type** - Back Type
+    > Wie der roborock in die Reinigungsstation fährt
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | -1 | NULL (wird immer auf diesen Wert zurück gesetzt.) |
+    | 0 | Vorwärts -> Laden und Staubbehälter entleeren |
+    | 1 | Rückwärts -> Mopp Waschen |
+
   * **dock_error_status** - Dock Error Status
     > Dock Fehlernummer
 
@@ -418,3 +427,14 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---: | :---: |
     | 0 | keine Station |
     | 3 | Reinigungsstation |
+
+  * **wash_phase** - Wash Phase
+    > Waschphase
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 10 | Befüllen Roboter Wassertank |
+    | 11 | Mopp Waschen mit Wasser und Reinigungsbürste |
+    | 12 | Wasserauffang der Station unter Reinigungsbürste leeren |
+    | 13 | Mopp Waschen nur Reinigungsbürste (Auswringen) |
+    | 14 | Reinigungsbürste in Parkposition fahren |
