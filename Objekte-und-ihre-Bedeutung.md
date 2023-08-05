@@ -4,7 +4,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
 # Roboter
 
-* ## cleaninginfo.*
+* ## cleaningInfo.*
 
   * **clean_area** - Total Area
     | Wert | Bedeutung |
@@ -22,9 +22,11 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | n | Dauer insgesamt in Stunden |
 
   * **dust_collection_count** - Times Dust Collected
+    >Anzahl der Entleerungen des Staubbehälters im Dock
+
     | Wert | Bedeutung |
     | :---: | :---: |
-    | n | ? |
+    | n | Anzahl |
 
 * ## cleaninginfo.Records.n
 
@@ -320,6 +322,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 16 | Fahrt zum Ziel |
     | 17 | Zonenreinigung |
     | 18 | Raumreinigung |
+    | 22 | Staubbehälter leeren (im Dock) |
+    | 23 | Mopp waschen (im Dock) |
+    | 26 | fahre Mopp waschen (im Dock) |
 
   * **water_box_carriage_status** - Water Box Carriage Status
     > Wischmopp
@@ -383,6 +388,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
 # Dock
 
+* ## cleaningInfo.*
+
+  * **dust_collection_count** - Times Dust Collected
+    >Anzahl der Entleerungen des Staubbehälters im Dock
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Anzahl |
+
 * ## consumables.*
 
   * **cleaning_brush_work_times** - High-speed maintenance brush
@@ -428,6 +442,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 0 | keine Station |
     | 3 | Reinigungsstation |
 
+  * **state** - State
+    > Status
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 22 | Staubbehälter leeren (im Dock) |
+    | 23 | Mopp waschen (im Dock) |
+    | 26 | fahre Mopp waschen (im Dock) |
+  
   * **wash_phase** - Wash Phase
     > Waschphase
 
@@ -438,3 +461,11 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 12 | Wasserauffang der Station unter Reinigungsbürste leeren |
     | 13 | Mopp Waschen nur Reinigungsbürste (Auswringen) |
     | 14 | Reinigungsbürste in Parkposition fahren |
+  
+  * **wash_ready** - Wash Ready
+    > Waschen Zustand
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 0 | Befüllen Roboter Wassertank |
+    | 1 | Mopp Waschen mit Wasser und Reinigungsbürste |
