@@ -473,5 +473,5 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 0 | steht Waschposition im Dock|
+    | 0 | steht in Waschposition im Dock|
     | 1 | steht in Ladeposition im Dock|
