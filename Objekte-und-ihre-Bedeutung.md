@@ -49,13 +49,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **clean_type** - Clean Type
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 2 | ? |
-    | 3 | ? |
+    | 1 | Gesamtreinigung (alle Räume) |
+    | 2 | Zonenreinigung |
+    | 3 | Raumreinigung |
 
   * **complete** - Completion Type
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 1 | ? |
+    | 1 | normal beendet |
+    | <> 1 | abgebrochen |
 
   * **duration** - Duration cleaning time
     | Wert | Bedeutung |
@@ -81,7 +83,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **start_type** - Start Type
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 2 | ? |
+    | 1 | manuell (Knopfdruck am Roboter) |
+    | 2 | via App (aus App oder ioBroker) |
+    | 3 | Planstart (durch Zeitplanung in der App) |
     | 101 | ? |
 
   * **wash_count** - Number of washes
@@ -464,9 +468,10 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 14 | Reinigungsbürste in Parkposition fahren |
   
   * **wash_ready** - Wash Ready
+    > Dock  
     > Waschen Zustand
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 0 | Befüllen Roboter Wassertank |
-    | 1 | Mopp Waschen mit Wasser und Reinigungsbürste |
+    | 0 | steht Waschposition im Dock|
+    | 1 | steht in Ladeposition im Dock|
