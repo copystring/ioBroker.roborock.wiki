@@ -54,15 +54,23 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 3 | Raumreinigung |
 
   * **complete** - Completion Type
+    > Ende Art
+
     | Wert | Bedeutung |
     | :---: | :---: |
+    | 0 | abgebrochen |
     | 1 | normal beendet |
-    | <> 1 | abgebrochen |
 
   * **duration** - Duration cleaning time
     | Wert | Bedeutung |
     | :---: | :---: |
     | n | Reinigungsdauer in Minuten |
+
+  * **dust_collection_status** - Dust Collection Status
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 0 | gesaugt |
+    | 1 | gesaugt + gewischt |
 
   * **end** - End cleaning time
     | Wert | Bedeutung |
@@ -72,6 +80,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **finish_reason** - Clean Finish Reason
     | Wert | Bedeutung |
     | :---: | :---: |
+    | 21 | ? |
+    | 24 | ? |
+    | 52 | ? |
     | 54 | ? |
     | 56 | ? |
 
