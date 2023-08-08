@@ -452,7 +452,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 # floors.*
 
 * **cleanCount** - Clean count
-    > Reinigungszyklen, Anzahl
+    > Reinigungszyklen, Anzahl  
+    > (Es sind nur diese drei Werte möglich.)
 
     | Wert | Bedeutung |
     | :---: | :---: |
