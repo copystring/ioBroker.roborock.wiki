@@ -269,6 +269,13 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 1 | anheben Wischmopp / rise |
     | 2 | ignorieren Teppich / ignore |
 
+* **clean_percent** - Cleaning progress
+    > Reinigungsfortschritt
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | 0 … 100 %  | Reinigungsfortschritt |
+
 * **dock_error_status** - Dock Error Status
     > Dock  
     > Fehlernummer
