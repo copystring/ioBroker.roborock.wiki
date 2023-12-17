@@ -294,7 +294,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | keine Station |
+    | 1 | Absaugstation |
     | 3 | Reinigungsstation |
+    | 8 | Reinigungsstation |
 
 * **fan_power** - Fan power
     > Saugstärke
