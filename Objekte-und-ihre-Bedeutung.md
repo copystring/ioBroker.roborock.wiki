@@ -296,7 +296,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 0 | keine Station |
     | 1 | Absaugstation |
     | 3 | Reinigungsstation |
-    | 8 | Reinigungsstation |
+    | 7 | Reinigungsstation (S8 Pro Ultra)|
+    | 8 | Reinigungsstation (Q REVO)|
 
 * **fan_power** - Fan power
     > Saugstärke
