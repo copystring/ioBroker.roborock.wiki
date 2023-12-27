@@ -384,19 +384,23 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 2 | ? |
+    | 1 | unbekannt |
+    | 2 | schlafend, ohne laden |
     | 3 | inaktiv / idle |
+    | 5 | reinigt |
     | 6 | Fahrt zur Ladestation |
     | 7 | Fernsteuerung |
     | 8 | laden |
     | 10 | Pause |
     | 11 | Punktreinigung |
+    | 12 | Fehler |
     | 16 | Fahrt zum Ziel |
     | 17 | Zonenreinigung |
     | 18 | Raumreinigung |
     | 22 | Staubbehälter leeren (im Dock) |
     | 23 | Mopp waschen (im Dock) |
     | 26 | fahre Mopp waschen (im Dock) |
+    | 29 | Karte erstellen |
 
 * **wash_phase** - Wash Phase
     > Dock  
