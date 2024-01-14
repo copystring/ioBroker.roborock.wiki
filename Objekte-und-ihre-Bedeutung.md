@@ -153,9 +153,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Bedeutung |
     | :---: | :---: |
-    | 0 | vermeiden Teppich / avoid |
-    | 1 | anheben Wischmopp / rise |
-    | 2 | ignorieren Teppich / ignore |
+    | Avoid | vermeiden Teppich |
+    | Rise | anheben Wischmopp |
+    | Ignore | ignorieren Teppich |
 
 * **set_custom_mode** - Sunction power
     > Saugstärke
