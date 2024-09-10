@@ -291,14 +291,17 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     > Dock  
     > Typ
 
-    | Wert | Bedeutung |
-    | :---: | :---: |
-    | 0 | keine Station |
-    | 1 | Absaugstation |
-    | 3 | Reinigungsstation |
-    | 5 | Reinigungsstation (Q8 Max+) |
-    | 7 | Reinigungsstation (S8 Pro Ultra)|
-    | 8 | Reinigungsstation (Q REVO)|
+    | Wert | Codename | Saugroboter |
+    | :---: | :---: | :---: |
+    | 0 | - | Keine Station
+    | 1 | - | S7+/S7Plus (Absaugstation)
+    | 2 | Onyx2 | G10
+    | 3 | Onyx3 | S7 Pro, MaxV Ultra
+    | 5 | Onyx-C | S8, S8 Plus, Q8, Q8 Max
+    | 6 | Onyx3 Plus | S7 Max Ultra
+    | 7 | Onyx4 | S8 Pro Ultra
+    | 8 | PEARL | Q Revo, P10
+    | 9 | Codename noch nicht bekannt | Q Revo Pro
 
 * **fan_power** - Fan power
     > Saugstärke
