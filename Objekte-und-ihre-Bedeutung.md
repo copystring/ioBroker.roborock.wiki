@@ -293,8 +293,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
     | Wert | Codename | Saugroboter |
     | :---: | :---: | :---: |
-    | 0 | - | Keine Station
-    | 1 | - | S7+/S7Plus (Absaugstation)
+    | 0 | - | Ladestation
+    | 1 | Onyx | S7+/S7Plus (Absaugstation)
     | 2 | Onyx2 | G10
     | 3 | Onyx3 | S7 Pro, MaxV Ultra
     | 5 | Onyx-C | S8, S8 Plus, Q8, Q8 Max
